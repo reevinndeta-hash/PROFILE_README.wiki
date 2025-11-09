@@ -75,13 +75,3 @@ To bridge **engineering innovation** with **AI-powered business systems**, empow
 
 ---
 
-### 🎨 **Theme Note**
-This profile is styled with a **blue & black visual theme** — symbolizing professionalism, intelligence, and precision — aligning with my focus on **AI, automation, and engineering excellence**.
-
----
-
-<div align="center">
-
-![Footer Divider](https://img.shields.io/badge/-End%20of%20Profile-0A66C2?style=flat-square)
-
-</div>
